@@ -40,7 +40,7 @@
 		"oxfmt": "^0.83.0",
 		"oxlint": "^1.95.0",
 		"oxlint-tsgolint": "^7.0.2008",
-		"svelte": "^5.57.3",
+		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.0",
 		"svelte-copyright": "^3.0.0",
 		"typescript": "~6",
