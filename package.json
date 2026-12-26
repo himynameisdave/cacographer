@@ -3,6 +3,10 @@
 	"version": "0.0.1",
 	"private": true,
 	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
 	"scripts": {
 		"dev": "concurrently -k -n game,web -c blue,magenta \"bun --watch server/index.ts\" \"vite dev\"",
 		"build": "vite build",
@@ -25,8 +29,8 @@
 	"devDependencies": {
 		"@himynameisdave/oxlint-config": "~2.3.0",
 		"@playwright/test": "^1.65.1",
-		"@sveltejs/adapter-static": "^3.0.10",
-		"@sveltejs/kit": "^2.70.3",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.1.1",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@types/bun": "^1.4.5",
 		"@typescript/native": "npm:typescript@^7.0.2",
@@ -41,9 +45,6 @@
 		"svelte-copyright": "^3.0.0",
 		"typescript": "~6",
 		"vite": "^8.4.0"
-	},
-	"overrides": {
-		"cookie": "^0.7.0"
 	},
 	"lint-staged": {
 		"*.{ts,js,mjs,cjs}": [
